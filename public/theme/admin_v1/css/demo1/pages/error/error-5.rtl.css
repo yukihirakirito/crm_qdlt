@@ -1,0 +1,126 @@
+
+.error-page {
+  align-items: center;
+  color: #1f1f1f;
+  display: flex;
+  background: linear-gradient(90deg, #FEE0DE 0%, #E4F5FD 51.39%, #DDEDFF 100%);
+}
+.error-page .main-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  min-height: unset;
+  padding-top: 50px;
+}
+
+.error-box {
+  margin: 0 auto;
+  max-width: 570px;
+  padding: 20px 0;
+  text-align: center;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+.error-box .error-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+}
+.error-box .bg-01 {
+  position: absolute;
+  top: 70px;
+  left: -15px;
+}
+.error-box .bg-02 {
+  position: absolute;
+  top: 25px;
+  right: -12px;
+}
+.error-box .bg-03 {
+  position: absolute;
+  top: 410px;
+  left: -60px;
+}
+.error-box .bg-04 {
+  position: absolute;
+  top: 260px;
+  right: -75px;
+}
+.error-box .bg-05 {
+  position: absolute;
+  bottom: 20px;
+  left: -180px;
+}
+.error-box .bg-06 {
+  position: absolute;
+  bottom: 115px;
+  right: -150px;
+}
+.error-box .bg-07 {
+  position: absolute;
+  bottom: 115px;
+  right: -150px;
+  z-index: 0;
+}
+.error-box h3 {
+  font-weight: 700;
+  font-size: 28px;
+  margin-top: 20px;
+}
+.error-box p {
+  margin-bottom: 30px;
+  color: var(--gray-700);
+  font-size: 16px;
+  font-weight: 400;
+}
+.error-box h4 {
+  font-size: 32px;
+  margin-bottom: 0;
+}
+.error-box h6 {
+  font-size: 16px;
+  margin: 35px 0px;
+}
+.error-box .big-text {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 1;
+  margin: 0;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  color: #fff;
+  border-bottom: 1px solid #F2F2F2;
+}
+.error-box .back-to-home-btn {
+  background: #FF4667;
+  color: var(--white);
+}
+.error-box .back-to-home-btn:hover {
+  background: #392C7D;
+}
+
+.error-logo {
+  margin-bottom: 50px;
+}
+.error-logo img {
+  width: 150px;
+}
+.email-display {
+  display: inline-block;
+  background-color: #f8f9fa;
+  color: #333;
+  padding: 8px 16px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.3s, color 0.3s;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+}
+.email-display:hover {
+  background-color: #e2e6ea;
+  color: #000;
+}

@@ -1,0 +1,38 @@
+/node_modules
+/public/hot
+/public/storage
+/public/css/app.css
+public/css/app.css
+public/js/app.js
+/public/js/app.js
+/public/css/app.js
+public/js/app.js
+public/mix-manifest.json
+/storage/*.key
+/vendor
+# /public
+# public/*
+# /public/
+.env
+public/mix-manifest.json
+/public/mix-manifest.json
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/.idea
+laravel-echo-server.json
+.vscode-upload.json
+composer.lock
+./composer.lock
+package-lock.json
+./package-lock.json
+public/css/app.css
+/.vscode
+readme.md
+readme.md
+.env
+.env.save
+.env.backup
+.env.*

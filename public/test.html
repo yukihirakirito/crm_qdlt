@@ -1,0 +1,12 @@
+<a href="#" result="allow" onclick="return CloseMySelf(this);">Allow</a>
+<a href="#" result="disallow" onclick="return CloseMySelf(this);">Don't Allow</a>
+<script>
+    function CloseMySelf(sender) {
+        try {
+            window.opener.HandlePopupResult(sender.getAttribute("result"));
+        }
+        catch (err) {}
+        window.close();
+        return false;
+    }
+</script>

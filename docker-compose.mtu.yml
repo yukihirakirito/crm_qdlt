@@ -1,0 +1,40 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: crm_mtu
+    restart: unless-stopped
+    working_dir: /var/www
+    volumes:
+      - /home/www/crmmtu:/var/www
+      - /home/www/crmmtu/storage:/var/www/storage
+      - /home/www/crmmtu/bootstrap/cache:/var/www/bootstrap/cache
+      - /home/www/crmmtu/public:/var/www/public
+
+    ports:
+      - "8004:9000"
+    environment:
+      - DB_HOST=mysql       # Tên container MySQL đã chạy trong network external
+      - DB_PORT=3306
+      - DB_USERNAME=root
+      - DB_PASSWORD=Qldt@cyberuni519
+      - DB_DATABASE=qldtv2
+    networks:
+      - qldt-mtu_network
+      - mysql-docker_internal_net
+
+  redis:
+    image: redis:alpine
+    container_name: laravel_redis_mtu1
+    restart: unless-stopped
+    ports:
+      - "6380:6379"
+    networks:
+      - qldt-mtu_network
+
+networks:
+  qldt-mtu_network:
+    external: true
+  mysql-docker_internal_net:
+    external: true
